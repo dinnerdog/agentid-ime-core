@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="944" height="368" viewBox="0 0 944 368" role="img" aria-labelledby="title desc">
+  <title id="title">每次改动用在哪里，会改变胜负</title>
+  <desc id="desc">两套策略各改变 6444 次首选。只配平改动次数，新策略少答对 2292 个首选。再配平方向时多 571 个，固定位置和方向仅多 28 个。</desc>
+  <rect width="944" height="368" rx="18" fill="#f6f6ee"/>
+  <g font-family="system-ui, 'Segoe UI', 'Microsoft YaHei', sans-serif" fill="#173c39">
+    <path d="M38 30h6v17h-6zm10 6h6v11h-6z" fill="#057564"/><path d="M58 41h6v6h-6z" fill="#b54222"/>
+    <text x="78" y="46" font-size="16" font-weight="650" letter-spacing="2">AGENT ID   /   V25</text>
+    <text x="905" y="46" text-anchor="end" font-size="16" fill="#476562">第 1–2 批　·　143,160 次跨文档查询</text>
+    <text x="37" y="98" font-size="32" font-weight="700">同样改 6,444 次，能多答对几个首选？</text>
+    <g stroke="#cedad5" stroke-width="1"><path d="M37 121H907M37 185H907M37 249H907M37 313H907"/></g>
+    <path d="M669 123V311" stroke="#718b85" stroke-width="1.5"/>
+    <g font-size="20" font-weight="580">
+      <text x="38" y="161">只固定次数</text><text x="38" y="225">再固定方向</text><text x="38" y="289">连位置也固定</text>
+    </g>
+    <rect x="302.28" y="142" width="366.72" height="23" rx="3" fill="#b44425"/>
+    <rect x="669" y="206" width="91.36" height="23" rx="3" fill="#067864"/>
+    <rect x="669" y="270" width="4.48" height="23" fill="#067864"/>
+    <g font-size="23" font-weight="700" text-anchor="end">
+      <text x="905" y="162" fill="#a7371a">−2,292</text>
+      <text x="905" y="226" fill="#056350">+571</text>
+      <text x="905" y="290" fill="#056350">+28</text>
+    </g>
+    <g font-size="16" fill="#476562"><text x="38" y="344">新策略 V25 减去旧策略 Value</text>
+      <text x="669" y="344" text-anchor="middle">0</text><text x="907" y="344" text-anchor="end">正确首选净变化</text>
+    </g>
+  </g>
+</svg>
