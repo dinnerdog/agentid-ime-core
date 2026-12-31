@@ -1,10 +1,10 @@
 Agent ID IME Core
 
-This source distribution includes the offline Pinyin homophone suggestion
-core, platform integration examples and tests under the Apache License,
-Version 2.0. The standalone tests use synthetic inputs.
+The C++ source code, mobile integration examples and tests are distributed
+under the Apache License, Version 2.0. The standalone tests use synthetic
+inputs.
 
-Separately distributed application binaries, QR artwork, brand assets,
-model weights and dictionaries are outside this source distribution.
-Third-party runtimes and platform SDKs are subject to their own licenses.
-
+The source license does not cover the application binaries, model weights,
+dictionaries, brand artwork, README illustrations and screenshots, download
+graphics or research manuscript. Third-party runtimes and platform SDKs
+are subject to their own licenses.
